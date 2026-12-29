@@ -1,1 +1,1 @@
-# docker-compose-training-bondar
+# docker-compose-training
